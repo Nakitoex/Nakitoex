@@ -122,7 +122,7 @@ Jogo de estratégia em que o jogador administra uma cidade futurista, equilibran
 
 **MVP:** mapa em grade, três recursos, simulação por turnos, salvamento de partidas e painel de indicadores.
 
-**Arquitetura proposta:** HTML/CSS/JavaScript (interface) → API Rust/Axum → SQLite. Inicialmente, o motor C++ pode ser desenvolvido e testado isoladamente; depois, integrado ao navegador por WebAssembly. O servidor deve validar resultados usados em rankings.
+**Arquitetura proposta:** HTML/CSS/JavaScript (interface) → API Rust/Axum → SQLite. Inicialmente, o motor C++ será desenvolvido e testado isoladamente; depois, integrado ao navegador por WebAssembly. O servidor deve validar resultados usados em rankings.
 
 **Evolução:** eventos dinâmicos, cenários personalizados, ranking e partidas assíncronas.
 

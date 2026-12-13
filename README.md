@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=101720&height=120&section=header&text=ARTHUR%20POZZETTI&fontSize=38&fontColor=E2E8F0&fontAlignY=48&desc=SOFTWARE%20ENGINEERING%20%7C%20PORTFOLIO&descSize=13&descAlignY=76" alt="Arthur Pozzetti | Software Engineering Portfolio" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=101720&height=120&section=header&text=ARTHUR%20POZZETTI&fontSize=38&fontColor=E2E8F0&fontAlignY=48&desc=SOFTWARE%20ENGINEERING%20%7C%20MY%20PORTFOLIO&descSize=13&descAlignY=76" alt="Arthur Pozzetti | Software Engineering Portfolio" />
   <h1>Arthur Pozzetti</h1>
   <p><strong>Software Engineering Student | Full-Stack Development</strong></p>
   <p>CEUB · 3º semestre · Brasília, Brasil</p>

@@ -162,6 +162,7 @@ Para os próximos projetos, pretendo adotar entregas incrementais com MVP defini
 
 <div align="center">
   <strong>Arthur Pozzetti · Nakitoex</strong>
+  <p>"A vida não é curta, você apenas não aprendeu a vive-la"</p>
   <p>Engenharia de software, aprendizado contínuo e construção de produtos digitais.</p>
   <a href="https://github.com/Nakitoex">GitHub</a> · <a href="https://www.linkedin.com/in/arthurpozzetti/">LinkedIn</a> · <a href="https://nakitoex.github.io/PortiflioHUB/">Portfólio</a> · <a href="mailto:ArthurBPozzetti@gmail.com">E-mail</a>
 </div>
